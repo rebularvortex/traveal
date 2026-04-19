@@ -1,0 +1,176 @@
+   <style>
+        /* ----- orange & black theme, white text ----- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #0b0b0b;  /* deep black background */
+            font-family: 'Segoe UI', 'Arial', sans-serif;
+            color: #ffffff;             /* white text default */
+            line-height: 1.5;
+            padding: 2rem 1.5rem;
+        }
+
+        /* main container – keeps content centered and readable */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #1a1a1a;         /* dark charcoal, almost black */
+            border-left: 6px solid #f57c00;  /* orange accent line */
+            border-right: 6px solid #f57c00;
+            border-radius: 28px 28px 20px 20px;
+            padding: 2rem 2rem 2.5rem;
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.8);
+        }
+
+        /* header area with orange highlights */
+        .page-header {
+            border-bottom: 3px solid #f57c00;
+            margin-bottom: 2.2rem;
+            padding-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #ffffff;
+            text-shadow: 3px 3px 0 #f57c00;   /* orange shadow – bold effect */
+            margin-bottom: 0.25rem;
+        }
+
+        .section-subhead {
+            font-size: 1.3rem;
+            color: #ffb86b;          /* lighter orange */
+            font-weight: 400;
+            margin-top: 0.25rem;
+            border-left: 4px solid #f57c00;
+            padding-left: 1rem;
+        }
+
+        /* tip category headings */
+        h2 {
+            font-size: 2rem;
+            margin: 2.2rem 0 1rem 0;
+            color: #ff8c00;           /* vivid orange */
+            border-bottom: 2px dashed #f57c00;
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+
+        /* tip list styling */
+        .tips-list {
+            list-style: none;
+            margin-top: 0.8rem;
+        }
+
+        .tips-list li {
+            background: #2a2a2a;        /* dark grey, black family */
+            margin-bottom: 1.2rem;
+            padding: 1.2rem 1.8rem;
+            border-radius: 20px 8px 20px 8px;
+            border-left: 8px solid #f57c00;   /* strong orange accent */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+            color: #fefefe;              /* pure white text */
+            font-size: 1.1rem;
+            transition: 0.1s ease;
+        }
+
+        /* optional hover effect – still basic, just for fun */
+        .tips-list li:hover {
+            border-left-width: 12px;
+            background: #323232;
+        }
+
+        /* tip strong / emphasis */
+        .tip-highlight {
+            color: #ffb86b;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* orange callout boxes for extra info */
+        .callout-box {
+            background: #221100;       /* very dark warm brown/black */
+            border: 2px solid #f57c00;
+            border-radius: 24px;
+            padding: 1.5rem 2rem;
+            margin: 2rem 0 1rem;
+            color: #ffffff;
+            box-shadow: inset 0 0 8px #3a2a0f;
+        }
+
+        .callout-box p {
+            margin-bottom: 0.75rem;
+        }
+
+        .callout-box strong {
+            color: #ffa64d;
+            font-size: 1.15rem;
+        }
+
+        /* simple nav reminder (because it's a project with three sections) */
+        .section-nav {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 1.8rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-badge {
+            background: #000000;
+            padding: 0.5rem 1.5rem;
+            border-radius: 40px;
+            border: 1.5px solid #f57c00;
+            color: white;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.1s;
+        }
+
+        .nav-badge.active {
+            background: #f57c00;
+            color: #000000;
+            border-color: #ffffff;
+            box-shadow: 0 0 10px #f57c00;
+        }
+
+        .nav-badge:hover {
+            background: #f57c00;
+            color: black;
+            cursor: default; /* we keep it simple, just visual */
+        }
+
+        /* small footer note */
+        .footer-note {
+            margin-top: 3rem;
+            text-align: right;
+            font-size: 0.95rem;
+            color: #bbbbbb;
+            border-top: 1px solid #3a3a3a;
+            padding-top: 1.5rem;
+        }
+
+        .footer-note span {
+            color: #ffa64d;
+        }
+
+        /* orange bullet decoration for tips list */
+        .custom-bullet {
+            color: #f57c00;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        /* responsive touch */
+        @media (max-width: 600px) {
+            body { padding: 1rem 0.8rem; }
+            h1 { font-size: 2.1rem; }
+            .container { padding: 1.5rem 1rem; }
+            .tips-list li { padding: 1rem 1rem; }
+        }
+    </style>
